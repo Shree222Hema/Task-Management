@@ -85,7 +85,7 @@ export default function Dashboard() {
             >
                 {stats.map((stat, idx) => (
                     <motion.div key={idx} variants={item}>
-                        <Card className="border-none shadow-sm bg-card/40 backdrop-blur-sm hover:bg-card/60 transition-colors">
+                        <Card className="shadow-sm bg-card/40 backdrop-blur-sm hover:bg-card/60 transition-colors">
                             <CardHeader className="flex flex-row items-center justify-between pb-2">
                                 <CardTitle className="text-sm font-medium text-muted-foreground">{stat.title}</CardTitle>
                                 <div className={`p-2 rounded-lg bg-background border ${stat.color}`}>
@@ -102,7 +102,7 @@ export default function Dashboard() {
 
             <div className="grid grid-cols-1 lg:grid-cols-4 gap-8">
                 <div className="lg:col-span-3 space-y-8">
-                    <Card className="border-none shadow-sm bg-card/40 backdrop-blur-sm">
+                    <Card className="shadow-sm bg-card/40 backdrop-blur-sm">
                         <CardHeader>
                             <div className="flex items-center justify-between">
                                 <div>
@@ -163,7 +163,7 @@ export default function Dashboard() {
                         </CardContent>
                     </Card>
 
-                    <Card className="border-none shadow-sm bg-card/40 backdrop-blur-sm">
+                    <Card className="shadow-sm bg-card/40 backdrop-blur-sm">
                         <CardHeader>
                             <CardTitle>Productivity Trend</CardTitle>
                             <CardDescription>Tasks created vs completed over the last 7 days</CardDescription>
@@ -175,7 +175,7 @@ export default function Dashboard() {
                 </div>
 
                 <div className="flex flex-col gap-8 lg:col-span-1 border-none">
-                    <Card className="border-none shadow-sm bg-card/40 backdrop-blur-sm">
+                    <Card className="shadow-sm bg-card/40 backdrop-blur-sm">
                         <CardHeader className="pb-2">
                             <CardTitle className="text-sm font-semibold uppercase tracking-wider text-muted-foreground/70">Task Distribution</CardTitle>
                         </CardHeader>
@@ -184,7 +184,7 @@ export default function Dashboard() {
                         </CardContent>
                     </Card>
 
-                    <Card className="border-none shadow-sm bg-card/40 backdrop-blur-sm">
+                    <Card className="shadow-sm bg-card/40 backdrop-blur-sm">
                         <CardHeader className="pb-2">
                             <CardTitle className="text-sm font-semibold uppercase tracking-wider text-muted-foreground/70">Upcoming Deadlines</CardTitle>
                         </CardHeader>
@@ -193,7 +193,7 @@ export default function Dashboard() {
                         </CardContent>
                     </Card>
 
-                    <Card className="border-none shadow-sm bg-card/40 backdrop-blur-sm">
+                    <Card className="shadow-sm bg-card/40 backdrop-blur-sm">
                         <CardHeader className="pb-2">
                             <CardTitle className="text-sm font-semibold uppercase tracking-wider text-muted-foreground/70">Project Progress</CardTitle>
                         </CardHeader>
